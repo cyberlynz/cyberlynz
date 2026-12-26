@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="ui-monospace,Consolas,monospace">
-<rect width="1200" height="300" rx="14" fill="#0F172A"/>
-<path d="M0 280H220l25-25h70M1200 40H980l-25 25H885" stroke="#2DD4BF" stroke-width="2" fill="none" opacity=".6"/>
-<circle cx="315" cy="255" r="6" fill="#2DD4BF"/><circle cx="885" cy="65" r="6" fill="#2DD4BF"/>
-<text x="600" y="155" text-anchor="middle" font-size="96" font-weight="bold" fill="#2DD4BF">LYNX</text>
-<text x="600" y="210" text-anchor="middle" font-size="26" fill="#FFFFFF">penetration testing · red team · web security</text>
-</svg>
