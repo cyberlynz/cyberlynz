@@ -1,66 +1,86 @@
 <div align="center">
 
-<img src="./profile/banner.svg" alt="LYNX — Collins Okike, offensive security and penetration testing" width="100%"/>
+<img src="./profile/banner.svg" alt="Lynx: cybersecurity, pentesting, SOC, homelab" width="100%"/>
 
-# Collins Okike | **Lynx**
+# 👋 Hey, I'm Collins aka **Lynx**
 
-**Offensive Security · Penetration Testing · Red Team · Web Application Security**
+**Aspiring Junior Penetration Tester · Red Team · Web App Security · TryHackMe Top 3%**
 
-I practise in authorised labs, investigate how weaknesses work, and document findings with practical remediation.
+I break things in authorized labs, work out why, and write up how to fix them.
 
-[![GitHub](https://img.shields.io/badge/GitHub-cyberlynz-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/cyberlynz)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_3%25-0F172A?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF)](https://tryhackme.com/p/cyberlinx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Collins_Okike-0F172A?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://www.linkedin.com/in/collinsokike/)
+[![GitHub](https://img.shields.io/badge/-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/cyberlynz)
+[![TryHackMe](https://img.shields.io/badge/-TryHackMe-0F172A?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF)](https://tryhackme.com/p/cyberlinx)
+
+![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
+
+**Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [📊 Stats](#stats) · [🐧 Projects](#projects)
 
 </div>
 
----
+## <a name="glance"></a><img src="./profile/bar.svg" height="22" alt=""> At a glance
 
-## <img src="./profile/bar.svg" height="20" alt=""> About
+**Experience**
 
-I am an offensive-security-focused cybersecurity practitioner building towards junior penetration testing and red team roles. My practical work includes reconnaissance, enumeration, vulnerability assessment, web application testing and exploitation in authorised lab environments.
+Ethical Hacking Intern at TechBiz Academy (completed 2026), Cybersecurity and Ethical Hacking Intern at NETWORKWALKS (remote, 2026) and cybersecurity trainee at TS Academy (2026).
 
-I also have complementary experience with SOC workflows, SIEM tools, log analysis and security investigations. I value clear evidence, accurate reporting and actionable remediation over simply running tools.
+**What I do**
 
-- **TryHackMe:** Top 3%, Sapphire league, 160+ rooms completed (December 2026).
-- **Training:** TS Academy, NETWORKWALKS and TechBiz Academy — all completed.
-- **Certifications:** Cybersecurity — TS Academy (August 2026); Introduction to Cybersecurity — Cisco (April 2026).
-- **Career direction:** Junior Penetration Tester, Junior Red Team Analyst, and web application security.
+Reconnaissance, enumeration, web application testing and vulnerability assessment, with risk-rated findings and remediation advice. SOC skills on the side.
 
-## <img src="./profile/bar.svg" height="20" alt=""> Technical Arsenal
+**Working towards**
 
-**Offensive security**
+A junior penetration tester or red team role, and responsible bug bounty work.
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0F172A?style=flat-square&logo=kalilinux&logoColor=2DD4BF)
-![Nmap](https://img.shields.io/badge/Nmap-0F172A?style=flat-square&logo=nmap&logoColor=2DD4BF)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0F172A?style=flat-square&logo=burpsuite&logoColor=2DD4BF)
-![Metasploit](https://img.shields.io/badge/Metasploit-0F172A?style=flat-square&logo=metasploit&logoColor=2DD4BF)
-![Gobuster](https://img.shields.io/badge/Gobuster-0F172A?style=flat-square&logoColor=2DD4BF)
-![SQLMap](https://img.shields.io/badge/SQLMap-0F172A?style=flat-square&logo=databricks&logoColor=2DD4BF)
-![Hydra](https://img.shields.io/badge/Hydra-0F172A?style=flat-square&logoColor=2DD4BF)
-![John the Ripper](https://img.shields.io/badge/John_the_Ripper-0F172A?style=flat-square&logo=linux&logoColor=2DD4BF)
+**Practice**
 
-**Defensive security and analysis**
+Over 160 TryHackMe rooms completed.
 
-![Splunk](https://img.shields.io/badge/Splunk-0F172A?style=flat-square&logo=splunk&logoColor=2DD4BF)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0F172A?style=flat-square&logo=microsoftazure&logoColor=2DD4BF)
-![Wazuh](https://img.shields.io/badge/Wazuh-0F172A?style=flat-square&logo=elastic&logoColor=2DD4BF)
-![Wireshark](https://img.shields.io/badge/Wireshark-0F172A?style=flat-square&logo=wireshark&logoColor=2DD4BF)
-![Nessus](https://img.shields.io/badge/Nessus-0F172A?style=flat-square&logo=tenable&logoColor=2DD4BF)
-![Suricata](https://img.shields.io/badge/Suricata-0F172A?style=flat-square&logo=linux&logoColor=2DD4BF)
+**Certificates**
 
-**Platforms and scripting**
+Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
 
-![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=2DD4BF)
-![Windows](https://img.shields.io/badge/Windows-0F172A?style=flat-square&logo=windows&logoColor=2DD4BF)
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=2DD4BF)
-![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=2DD4BF)
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=2DD4BF)
-![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2DD4BF)
+## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab Stack
 
-*These tools reflect practical exposure at different levels, not mastery of every tool.*
+This is where I practise attacks on machines I'm allowed to break, work out what happened and write it up. It all runs on one desktop, so I make 16 GB of RAM count.
 
-## <img src="./profile/bar.svg" height="20" alt=""> Featured Security Work
+### 🖥️ Host and virtualisation
+
+- **Host:** Windows desktop with 16 GB RAM
+- **Hypervisor:** VirtualBox, running an isolated lab network ([setup write-up](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP))
+
+### ⚔️ Attack box
+
+- **OS:** Kali Linux virtual machine
+- **Recon and scanning:** Nmap, Zenmap, Gobuster, whois, WhatWeb, dnsrecon ([recon write-up](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE))
+- **Web testing:** Burp Suite, SQLMap, Nikto
+- **Exploitation and passwords:** Metasploit, Hydra, John the Ripper
+
+### 🎯 Targets
+
+- **Metasploitable 2:** service enumeration and exploitation practice
+- **DVWA:** SQL injection, cross-site scripting and authentication testing ([lab notes](https://github.com/cyberlynz/TECHBIZ))
+
+### 🛡️ SOC and monitoring
+
+- **Wazuh:** SIEM practice, including fixing an indexer that would not start (memory settings, JVM heap, service timeout)
+- **Also used in training:** Splunk, Microsoft Sentinel, Suricata, Wireshark, Nessus, VirusTotal
+
+### 🤖 AI security
+
+- **[AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER):** labs on prompt injection, RAG exploitation, multi-agent and supply chain attacks
+- **In progress:** PentestGPT on Kali with a free local Ollama model
+
+## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
+
+<div align="center">
+  <img width="48%" alt="GitHub stats" src="./profile/stats.svg"/>
+  <img width="48%" alt="Most used languages" src="./profile/top-langs.svg"/>
+</div>
+<div align="center">
+  <img width="96%" alt="Contribution streak" src="./profile/streak.svg"/>
+</div>
+
+## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
 <div align="center">
 
@@ -73,77 +93,16 @@ I also have complementary experience with SOC workflows, SIEM tools, log analysi
 
 </div>
 
-### Selected project details
+**TechBiz Basic Pentesting capstone:** completed an authorised TryHackMe Basic Pentesting assessment. The documented work covered version disclosure, a development directory exposure, SMB username enumeration, weak SSH password discovery, and review of an exposed SSH key and backup file.
 
-- **TechBiz Basic Pentesting capstone:** completed an authorised TryHackMe Basic Pentesting assessment. The documented chain included version disclosure, a development directory exposure, SMB username enumeration, weak SSH password discovery, and review of an exposed SSH key and backup file.
-- **Apex Healthcare legacy systems capstone:** assessed Kioptrix and Metasploitable 2, documenting legacy service weaknesses, risk, remediation and governance considerations.
-- **Mediroza General Hospital assessment:** black-box assessment work covering web and network checks, including an exposed `/old` directory containing a database backup. Login testing and patient-portal assessment stayed within the authorised scope.
-- **TryHackMe:** practical room write-ups and evidence-based learning notes.
-- **AI Red Teamer:** security-related experimentation covering prompt injection, RAG and multi-agent risks.
+**Apex Healthcare legacy systems capstone:** assessed Kioptrix and Metasploitable 2, documenting legacy service weaknesses, risk and remediation.
 
-## <img src="./profile/bar.svg" height="20" alt=""> Internship Portfolio
+**Mediroza General Hospital assessment:** black-box assessment work covering web and network checks, including an exposed `/old` directory containing a database backup. Login testing and patient-portal assessment stayed within the authorised scope.
 
-### TechBiz Academy — Ethical Hacking Internship (Completed)
+## <img src="./profile/bar.svg" height="22" alt=""> More Projects
 
-Six weeks of practical assignments and a submitted capstone report.
-
-| Week | Focus |
-|---|---|
-| 1 | Cybersecurity fundamentals, networking, ports, OSI model and Kali setup |
-| 2 | Linux, networking tools, subnetting and vulnerable lab setup |
-| 3 | Footprinting, passive OSINT and Nmap enumeration |
-| 4 | Vulnerability scanning, HTTP, Burp Suite and OWASP Top 10 |
-| 5 | SQL injection and cross-site scripting on DVWA |
-| 6 | Metasploit, hash cracking and capstone penetration test |
-
-**Portfolio:** [TechBiz repository](https://github.com/cyberlynz/TECHBIZ)
-
-### NETWORKWALKS — Cybersecurity and Ethical Hacking Internship (Completed)
-
-Remote internship, Batch B083. Practical work included reconnaissance, network scanning, password auditing and penetration-testing documentation.
-
-**Portfolio:** [NETWORKWALKS repository](https://github.com/cyberlynz/NETWORKWALKS)
-
-### TS Academy — Cybersecurity Training (Completed)
-
-Practical offensive and defensive security training, including the Apex Healthcare legacy systems capstone.
-
-## <img src="./profile/bar.svg" height="20" alt=""> Home Lab
-
-- **Host:** Windows 10 desktop, 16 GB RAM.
-- **Virtualisation:** VirtualBox and isolated lab networks.
-- **Attack environment:** Kali Linux.
-- **Practice targets:** Metasploitable 2, DVWA and authorised TryHackMe machines.
-- **Security monitoring:** Wazuh, Splunk, Microsoft Sentinel, Wireshark and Suricata.
-
-I use this environment for controlled reconnaissance, enumeration, vulnerability testing, exploitation practice and security monitoring.
-
-## <img src="./profile/bar.svg" height="20" alt=""> GitHub Activity
-
-<div align="center">
-  <img width="49%" alt="GitHub statistics" src="./profile/stats.svg"/>
-  <img width="49%" alt="Most used languages" src="./profile/top-langs.svg"/>
-  <img width="96%" alt="GitHub contribution streak" src="./profile/streak.svg"/>
-</div>
-
-<sub>These cards are generated and committed by GitHub Actions. They reflect GitHub activity, not TryHackMe activity.</sub>
-
-## <img src="./profile/bar.svg" height="20" alt=""> Other Projects
-
-- **[Demo FC Hub](https://github.com/cyberlynz/Demo-FC):** football tournament management application built with React, TypeScript, Tailwind and Supabase.
-- **[My GitHub repositories](https://github.com/cyberlynz?tab=repositories):** additional development, learning and security work.
-
-## <img src="./profile/bar.svg" height="20" alt=""> Connect
-
-I am building towards junior offensive-security opportunities and welcome relevant professional connections.
-
-- [LinkedIn](https://www.linkedin.com/in/collinsokike/)
-- [GitHub](https://github.com/cyberlynz)
-- [TryHackMe](https://tryhackme.com/p/cyberlinx)
-- Email: collinsokiks@gmail.com
-
-<div align="center">
-
-**Learn. Test. Document. Improve.**
-
-</div>
+- 🤖 **[AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER)**: security labs on prompt injection, RAG, multi-agent, supply chain and model extraction.
+- 🛡️ **[NetworkWalks Internship](https://github.com/cyberlynz/NETWORKWALKS)**: reconnaissance, network scanning, pentest reporting and password cracking.
+- 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)**: six Kali tools, with commands and screenshot evidence.
+- 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)**: an isolated VirtualBox and Kali lab.
+- ⚽ **[Demo FC Hub](https://github.com/cyberlynz/Demo-FC)**: football tournament management app built with React, TypeScript, Tailwind and Supabase.
