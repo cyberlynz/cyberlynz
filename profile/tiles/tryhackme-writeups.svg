@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170">
 <rect x="1" y="1" width="558" height="168" rx="14" fill="#111827" stroke="#334155" stroke-width="2"/>
 <rect x="1" y="1" width="7" height="168" rx="3" fill="#FBBF24"/>
-<g opacity=".16" stroke="#FBBF24" fill="none" stroke-width="1.5"><path d="M405 0v170M440 0v170M475 0v170M510 0v170M545 0v170"/><path d="M390 25h170M390 55h170M390 85h170M390 115h170M390 145h170"/></g>
-<text x="34" y="42" fill="#FBBF24" font-family="Consolas,monospace" font-size="13" letter-spacing="2">PRACTICAL LEARNING</text>
-<text x="34" y="87" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="27" font-weight="700">TRYHACKME WRITEUPS</text>
-<text x="34" y="120" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="15">160+ rooms · Top 3% (Dec 2026)</text>
+<g opacity=".13" stroke="#FBBF24" fill="none" stroke-width="1.5"><path d="M405 0v170M440 0v170M475 0v170M510 0v170M545 0v170"/><path d="M390 25h170M390 55h170M390 85h170M390 115h170M390 145h170"/></g>
+<text x="34" y="48" fill="#FBBF24" font-family="Consolas,monospace" font-size="13" letter-spacing="2">PRACTICE</text>
+<text x="34" y="105" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="29" font-weight="700">TRYHACKME</text>
 <text x="518" y="143" text-anchor="end" fill="#FBBF24" font-family="Consolas,monospace" font-size="24" font-weight="700">04</text>
 <path d="M34 145h120" stroke="#FBBF24" stroke-width="2" opacity=".7"/>
 </svg>
