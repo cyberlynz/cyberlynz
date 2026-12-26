@@ -13,7 +13,7 @@ I break things in authorized labs, work out why, and write up how to fix them.
 
 ![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
 
-**Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [🐧 Featured work](#projects) · [📊 Stats](#stats)
+**Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [🐧 Featured work](#projects)
 
 </div>
 
@@ -25,35 +25,24 @@ I enjoy learning by doing, documenting what I find and understanding how vulnera
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-My home lab is where I practise, experiment with security tools and work through hands-on challenges. I mainly use Kali Linux and VirtualBox, with platforms like TryHackMe and vulnerable machines for practice.
+I practise on Kali Linux in VirtualBox, against deliberately vulnerable targets and TryHackMe rooms.
+
+- **Targets:** Metasploitable 2 and DVWA
+- **Practised:** [exploitation with Metasploit](https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%206/Task%201) and [SQL injection testing](https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%205/Task%201)
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
 <div align="center">
 
-<a href="https://github.com/cyberlynz/TECHBIZ"><img src="./profile/tiles/techbiz-basic-pentesting.svg" width="48%" alt="TechBiz Academy — Basic Pentesting capstone"/></a>
-<img src="./profile/tiles/apex-legacy-systems.svg" width="48%" alt="TS Academy — legacy systems capstone"/>
-<a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/mediroza-assessment.svg" width="48%" alt="Mediroza General Hospital assessment"/></a>
-<a href="https://github.com/cyberlynz/Collins/tree/main/TryHackMe-Writeups"><img src="./profile/tiles/tryhackme-writeups.svg" width="48%" alt="TryHackMe writeups"/></a>
-<a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/networkwalks-internship.svg" width="48%" alt="NETWORKWALKS internship portfolio"/></a>
-<a href="https://github.com/cyberlynz/Ai-RED-TEAMER"><img src="./profile/tiles/ai-red-teamer.svg" width="48%" alt="AI Red Teamer security project"/></a>
+<a href="https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%206/Task%203"><img src="./profile/tiles/techbiz-basic-pentesting.svg" width="48%" alt="TechBiz Academy capstone: TryHackMe Basic Pentesting"/></a>
+<a href="https://github.com/cyberlynz/NETWORKWALKS/tree/HEAD/WEEK%204"><img src="./profile/tiles/mediroza-assessment.svg" width="48%" alt="NetworkWalks training project: Mediroza penetration test"/></a>
+<a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/networkwalks-internship.svg" width="48%" alt="NetworkWalks internship portfolio"/></a>
+<a href="https://github.com/cyberlynz/Ai-RED-TEAMER"><img src="./profile/tiles/ai-red-teamer.svg" width="48%" alt="AI Red Teamer security labs"/></a>
 
-</div>
-
-## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
-
-<div align="center">
-  <img width="48%" alt="GitHub stats" src="./profile/stats.svg"/>
-  <img width="48%" alt="Most used languages" src="./profile/top-langs.svg"/>
-</div>
-<div align="center">
-  <img width="96%" alt="Contribution streak" src="./profile/streak.svg"/>
 </div>
 
 ## <img src="./profile/bar.svg" height="22" alt=""> More Projects
 
-- 🤖 **[AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER)**: security labs on prompt injection, RAG, multi-agent, supply chain and model extraction.
-- 🛡️ **[NetworkWalks Internship](https://github.com/cyberlynz/NETWORKWALKS)**: reconnaissance, network scanning, pentest reporting and password cracking.
 - 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)**: six Kali tools, with commands and screenshot evidence.
 - 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)**: an isolated VirtualBox and Kali lab.
 - ⚽ **[Demo FC Hub](https://github.com/cyberlynz/Demo-FC)**: football tournament management app built with React, TypeScript, Tailwind and Supabase.
