@@ -41,32 +41,11 @@ Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-I use a local virtual lab to practise reconnaissance, enumeration, web application testing and exploitation without exposing everyday devices or networks. The setup is kept lightweight so I can run practical exercises on my available hardware.
+I run Kali Linux in VirtualBox on my Windows 10 desktop (16 GB RAM), using isolated virtual networks for hands-on security practice.
 
-### Environment
+**Tools I use:** Nmap, Gobuster, WhatWeb, Burp Suite, SQLMap, Nikto, Metasploit, Hydra, John the Ripper, Wireshark, Wazuh, Splunk, Microsoft Sentinel, Suricata and Nessus.
 
-- **Host system:** Windows 10 desktop with 16 GB RAM.
-- **Virtualisation:** Oracle VirtualBox.
-- **Testing machine:** Kali Linux virtual machine.
-- **Networking:** Isolated VirtualBox lab networks for controlled testing.
-
-### Tools by task
-
-| Area | Tools and platforms |
-|---|---|
-| Reconnaissance and enumeration | Nmap, Gobuster, WhatWeb, whois, dnsrecon |
-| Web application testing | Burp Suite, SQLMap, Nikto |
-| Exploitation and password auditing | Metasploit, Hydra, John the Ripper |
-| Traffic and security monitoring | Wireshark, Wazuh, Splunk, Microsoft Sentinel, Suricata |
-| Vulnerability assessment | Nessus |
-
-### Practice targets
-
-- **Metasploitable 2 and Kioptrix:** legacy service enumeration and exploitation exercises.
-- **DVWA:** controlled web vulnerability practice, including SQL injection and cross-site scripting.
-- **TryHackMe:** guided rooms and machines for practical security learning.
-
-I keep testing within systems and environments where I have permission, and document the evidence, impact and remediation for each assessment.
+**Practice environments:** Metasploitable 2, Kioptrix, DVWA and TryHackMe.
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
