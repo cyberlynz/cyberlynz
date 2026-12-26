@@ -41,11 +41,7 @@ Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-I run Kali Linux in VirtualBox on my Windows 10 desktop (16 GB RAM), using isolated virtual networks for hands-on security practice.
-
-**Tools I use:** Nmap, Gobuster, WhatWeb, Burp Suite, SQLMap, Nikto, Metasploit, Hydra, John the Ripper, Wireshark, Wazuh, Splunk, Microsoft Sentinel, Suricata and Nessus.
-
-**Practice environments:** Metasploitable 2, Kioptrix, DVWA and TryHackMe.
+My home lab is where I practise, experiment with security tools and work through hands-on challenges. I mainly use Kali Linux and VirtualBox, with platforms like TryHackMe and vulnerable machines for practice.
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
