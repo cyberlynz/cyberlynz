@@ -19,25 +19,9 @@ I break things in authorized labs, work out why, and write up how to fix them.
 
 ## <a name="glance"></a><img src="./profile/bar.svg" height="22" alt=""> At a glance
 
-**Experience**
+I'm focused on offensive security, especially penetration testing, web application security and red teaming. I've completed cybersecurity training and internships, and continue building my skills through hands-on labs and security challenges.
 
-Ethical Hacking Intern at TechBiz Academy (completed 2026), Cybersecurity and Ethical Hacking Intern at NETWORKWALKS (remote, 2026) and cybersecurity trainee at TS Academy (2026).
-
-**What I do**
-
-Reconnaissance, enumeration, web application testing and vulnerability assessment, with risk-rated findings and remediation advice. SOC skills on the side.
-
-**Working towards**
-
-A junior penetration tester or red team role, and responsible bug bounty work.
-
-**Practice**
-
-Over 160 TryHackMe rooms completed.
-
-**Certificates**
-
-Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
+I enjoy learning by doing, documenting what I find and understanding how vulnerabilities can be fixed. I'm also developing my knowledge of security monitoring and incident investigation.
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
