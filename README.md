@@ -40,11 +40,7 @@ My home lab is where I practise, experiment with security tools and work through
 
 </div>
 
-**TechBiz Basic Pentesting capstone:** completed an authorised TryHackMe Basic Pentesting assessment. The documented work covered version disclosure, a development directory exposure, SMB username enumeration, weak SSH password discovery, and review of an exposed SSH key and backup file.
-
-**Apex Healthcare legacy systems capstone:** assessed Kioptrix and Metasploitable 2, documenting legacy service weaknesses, risk and remediation.
-
-**Mediroza General Hospital assessment:** black-box assessment work covering web and network checks, including an exposed `/old` directory containing a database backup. Login testing and patient-portal assessment stayed within the authorised scope.
+These are some of the security projects and assessments I've worked on through my training, internships and personal practice. They include penetration testing, legacy system security, reconnaissance and hands-on security challenges.
 
 ## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
 
