@@ -25,10 +25,7 @@ I enjoy learning by doing, documenting what I find and understanding how vulnera
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-I practise on Kali Linux in VirtualBox, against deliberately vulnerable targets and TryHackMe rooms.
-
-- **Targets:** Metasploitable 2 and DVWA
-- **Practised:** [exploitation with Metasploit](https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%206/Task%201) and [SQL injection testing](https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%205/Task%201)
+My home lab is where I practise, experiment with security tools and work through hands-on challenges. I mainly use Kali Linux and VirtualBox, with platforms like TryHackMe and vulnerable machines for practice.
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
