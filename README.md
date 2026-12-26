@@ -35,9 +35,9 @@ I also have complementary experience with SOC workflows, SIEM tools, log analysi
 ![Nmap](https://img.shields.io/badge/Nmap-0F172A?style=flat-square&logo=nmap&logoColor=2DD4BF)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-0F172A?style=flat-square&logo=burpsuite&logoColor=2DD4BF)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0F172A?style=flat-square&logo=metasploit&logoColor=2DD4BF)
-![Gobuster](https://img.shields.io/badge/Gobuster-0F172A?style=flat-square&logo=gnu?logoColor=2DD4BF)
+![Gobuster](https://img.shields.io/badge/Gobuster-0F172A?style=flat-square&logoColor=2DD4BF)
 ![SQLMap](https://img.shields.io/badge/SQLMap-0F172A?style=flat-square&logo=databricks&logoColor=2DD4BF)
-![Hydra](https://img.shields.io/badge/Hydra-0F172A?style=flat-square&logo= kali-linux&logoColor=2DD4BF)
+![Hydra](https://img.shields.io/badge/Hydra-0F172A?style=flat-square&logoColor=2DD4BF)
 ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-0F172A?style=flat-square&logo=linux&logoColor=2DD4BF)
 
 **Defensive security and analysis**
@@ -65,7 +65,7 @@ I also have complementary experience with SOC workflows, SIEM tools, log analysi
 <div align="center">
 
 <a href="https://github.com/cyberlynz/TECHBIZ"><img src="./profile/tiles/techbiz-basic-pentesting.svg" width="48%" alt="TechBiz Academy — Basic Pentesting capstone"/></a>
-<a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/apex-legacy-systems.svg" width="48%" alt="TS Academy — legacy systems capstone"/></a>
+<img src="./profile/tiles/apex-legacy-systems.svg" width="48%" alt="TS Academy — legacy systems capstone"/>
 <a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/mediroza-assessment.svg" width="48%" alt="Mediroza General Hospital assessment"/></a>
 <a href="https://github.com/cyberlynz/Collins/tree/main/TryHackMe-Writeups"><img src="./profile/tiles/tryhackme-writeups.svg" width="48%" alt="TryHackMe writeups"/></a>
 <a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/networkwalks-internship.svg" width="48%" alt="NETWORKWALKS internship portfolio"/></a>
