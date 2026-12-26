@@ -1,23 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">LYNX — Collins Okike</title>
-<desc id="desc">Cybersecurity profile banner with terminal-inspired network lines in navy and teal.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#14243A"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2DD4BF" stop-opacity=".05"/><stop offset=".5" stop-color="#2DD4BF" stop-opacity=".28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity=".05"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-<g fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity=".35">
- <path d="M0 70H140L190 120H270M0 105H100L160 165H250M1200 65H1060L1000 125H930M1200 110H1100L1045 165H960"/>
- <path d="M70 320V260L130 200H220M1120 320V255L1065 200H980"/>
- <path d="M350 0V42L390 82H460M850 0V42L810 82H740"/>
-</g>
-<g fill="#2DD4BF">
- <circle cx="140" cy="70" r="4"/><circle cx="270" cy="120" r="4"/><circle cx="1000" cy="125" r="4"/><circle cx="930" cy="65" r="4"/><circle cx="130" cy="200" r="4"/><circle cx="1065" cy="200" r="4"/>
-</g>
-<rect x="255" y="48" width="690" height="224" rx="16" fill="url(#glow)" stroke="#2DD4BF" stroke-opacity=".3"/>
-<text x="600" y="145" text-anchor="middle" fill="#2DD4BF" font-family="Consolas,monospace" font-size="82" font-weight="700" letter-spacing="8">LYNX</text>
-<text x="600" y="190" text-anchor="middle" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="600">COLLINS OKIKE</text>
-<text x="600" y="230" text-anchor="middle" fill="#CBD5E1" font-family="Consolas,monospace" font-size="16" letter-spacing="2">OFFENSIVE SECURITY · PENETRATION TESTING · RED TEAM</text>
-<text x="34" y="290" fill="#64748B" font-family="Consolas,monospace" font-size="11">AUTHORISED TESTING // EVIDENCE-BASED REPORTING</text>
-<text x="1166" y="290" text-anchor="end" fill="#64748B" font-family="Consolas,monospace" font-size="11">CYBERLYNX</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="ui-monospace,Consolas,monospace">
+<rect width="1200" height="300" rx="14" fill="#0F172A"/>
+<path d="M0 280H220l25-25h70M1200 40H980l-25 25H885" stroke="#2DD4BF" stroke-width="2" fill="none" opacity=".6"/>
+<circle cx="315" cy="255" r="6" fill="#2DD4BF"/><circle cx="885" cy="65" r="6" fill="#2DD4BF"/>
+<text x="600" y="155" text-anchor="middle" font-size="96" font-weight="bold" fill="#2DD4BF">LYNX</text>
+<text x="600" y="210" text-anchor="middle" font-size="26" fill="#FFFFFF">penetration testing · red team · web security</text>
 </svg>
