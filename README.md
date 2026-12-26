@@ -10,7 +10,7 @@ I break things in authorized labs, work out why, and write up how to fix them.
 
 [![GitHub](https://img.shields.io/badge/-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/cyberlynz)
 [![TryHackMe](https://img.shields.io/badge/-TryHackMe-0F172A?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF)](https://tryhackme.com/p/cyberlinx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/collinsokike/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://www.linkedin.com/in/collinsokike/)
 
 ![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
 
