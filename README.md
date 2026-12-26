@@ -40,8 +40,6 @@ My home lab is where I practise, experiment with security tools and work through
 
 </div>
 
-These are some of the security projects and assessments I've worked on through my training, internships and personal practice. They include penetration testing, legacy system security, reconnaissance and hands-on security challenges.
-
 ## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
 
 <div align="center">
