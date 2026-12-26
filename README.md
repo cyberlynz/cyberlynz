@@ -11,6 +11,8 @@ I break things in authorized labs, work out why, and write up how to fix them.
 [![GitHub](https://img.shields.io/badge/-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/cyberlynz)
 [![TryHackMe](https://img.shields.io/badge/-TryHackMe-0F172A?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF)](https://tryhackme.com/p/cyberlinx)
 
+![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
+
 **Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [📊 Stats](#stats) · [🐧 Projects](#projects)
 
 </div>
@@ -37,31 +39,36 @@ Over 160 TryHackMe rooms completed.
 
 Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
 
-## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Lab Stack
+## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab Stack
 
-Tools I've used in training and labs.
+This is where I practise attacks on machines I'm allowed to break, work out what happened and write it up. It all runs on one desktop, so I make 16 GB of RAM count.
 
-```mermaid
-flowchart LR
-    W[Windows desktop] --> V[VirtualBox]
-    V --> K[Kali Linux]
-    K --> T[Lab targets: Metasploitable 2 and DVWA]
-```
+### 🖥️ Host and virtualisation
 
-### Offensive
+- **Host:** Windows desktop with 16 GB RAM
+- **Hypervisor:** VirtualBox, running an isolated lab network ([setup write-up](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP))
 
-- **Recon and enumeration:** Nmap, Zenmap, Gobuster, OSINT
-- **Web testing:** Burp Suite, SQLMap, Hydra, Nikto
-- **Exploitation and passwords:** Metasploit, John the Ripper
+### ⚔️ Attack box
 
-### Defensive
+- **OS:** Kali Linux virtual machine
+- **Recon and scanning:** Nmap, Zenmap, Gobuster, whois, WhatWeb, dnsrecon ([recon write-up](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE))
+- **Web testing:** Burp Suite, SQLMap, Nikto
+- **Exploitation and passwords:** Metasploit, Hydra, John the Ripper
 
-- **Monitoring:** Splunk, Microsoft Sentinel, Wazuh, Suricata
-- **Analysis:** Wireshark, Nessus, VirusTotal
+### 🎯 Targets
 
-### Scripting and platforms
+- **Metasploitable 2:** service enumeration and exploitation practice
+- **DVWA:** SQL injection, cross-site scripting and authentication testing ([lab notes](https://github.com/cyberlynz/TECHBIZ))
 
-- Python, Bash, Linux, Windows, Docker, Git
+### 🛡️ SOC and monitoring
+
+- **Wazuh:** SIEM practice, including fixing an indexer that would not start (memory settings, JVM heap, service timeout)
+- **Also used in training:** Splunk, Microsoft Sentinel, Suricata, Wireshark, Nessus, VirusTotal
+
+### 🤖 AI security
+
+- **[AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER):** labs on prompt injection, RAG exploitation, multi-agent and supply chain attacks
+- **In progress:** PentestGPT on Kali with a free local Ollama model
 
 ## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
 
