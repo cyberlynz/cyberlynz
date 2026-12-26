@@ -13,7 +13,7 @@ I break things in authorized labs, work out why, and write up how to fix them.
 
 ![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
 
-**Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [📊 Stats](#stats) · [🐧 Projects](#projects)
+**Jump to:** [🧭 At a glance](#glance) · [🧪 Lab stack](#lab) · [🐧 Featured work](#projects) · [📊 Stats](#stats)
 
 </div>
 
@@ -39,46 +39,34 @@ Over 160 TryHackMe rooms completed.
 
 Cybersecurity, TS Academy (2026). Introduction to Cybersecurity, Cisco (2026).
 
-## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab Stack
+## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-This is where I practise attacks on machines I'm allowed to break, work out what happened and write it up. It all runs on one desktop, so I make 16 GB of RAM count.
+I use a local virtual lab to practise reconnaissance, enumeration, web application testing and exploitation without exposing everyday devices or networks. The setup is kept lightweight so I can run practical exercises on my available hardware.
 
-### 🖥️ Host and virtualisation
+### Environment
 
-- **Host:** Windows desktop with 16 GB RAM
-- **Hypervisor:** VirtualBox, running an isolated lab network ([setup write-up](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP))
+- **Host system:** Windows 10 desktop with 16 GB RAM.
+- **Virtualisation:** Oracle VirtualBox.
+- **Testing machine:** Kali Linux virtual machine.
+- **Networking:** Isolated VirtualBox lab networks for controlled testing.
 
-### ⚔️ Attack box
+### Tools by task
 
-- **OS:** Kali Linux virtual machine
-- **Recon and scanning:** Nmap, Zenmap, Gobuster, whois, WhatWeb, dnsrecon ([recon write-up](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE))
-- **Web testing:** Burp Suite, SQLMap, Nikto
-- **Exploitation and passwords:** Metasploit, Hydra, John the Ripper
+| Area | Tools and platforms |
+|---|---|
+| Reconnaissance and enumeration | Nmap, Gobuster, WhatWeb, whois, dnsrecon |
+| Web application testing | Burp Suite, SQLMap, Nikto |
+| Exploitation and password auditing | Metasploit, Hydra, John the Ripper |
+| Traffic and security monitoring | Wireshark, Wazuh, Splunk, Microsoft Sentinel, Suricata |
+| Vulnerability assessment | Nessus |
 
-### 🎯 Targets
+### Practice targets
 
-- **Metasploitable 2:** service enumeration and exploitation practice
-- **DVWA:** SQL injection, cross-site scripting and authentication testing ([lab notes](https://github.com/cyberlynz/TECHBIZ))
+- **Metasploitable 2 and Kioptrix:** legacy service enumeration and exploitation exercises.
+- **DVWA:** controlled web vulnerability practice, including SQL injection and cross-site scripting.
+- **TryHackMe:** guided rooms and machines for practical security learning.
 
-### 🛡️ SOC and monitoring
-
-- **Wazuh:** SIEM practice, including fixing an indexer that would not start (memory settings, JVM heap, service timeout)
-- **Also used in training:** Splunk, Microsoft Sentinel, Suricata, Wireshark, Nessus, VirusTotal
-
-### 🤖 AI security
-
-- **[AI Red Teamer](https://github.com/cyberlynz/Ai-RED-TEAMER):** labs on prompt injection, RAG exploitation, multi-agent and supply chain attacks
-- **In progress:** PentestGPT on Kali with a free local Ollama model
-
-## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
-
-<div align="center">
-  <img width="48%" alt="GitHub stats" src="./profile/stats.svg"/>
-  <img width="48%" alt="Most used languages" src="./profile/top-langs.svg"/>
-</div>
-<div align="center">
-  <img width="96%" alt="Contribution streak" src="./profile/streak.svg"/>
-</div>
+I keep testing within systems and environments where I have permission, and document the evidence, impact and remediation for each assessment.
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
@@ -98,6 +86,16 @@ This is where I practise attacks on machines I'm allowed to break, work out what
 **Apex Healthcare legacy systems capstone:** assessed Kioptrix and Metasploitable 2, documenting legacy service weaknesses, risk and remediation.
 
 **Mediroza General Hospital assessment:** black-box assessment work covering web and network checks, including an exposed `/old` directory containing a database backup. Login testing and patient-portal assessment stayed within the authorised scope.
+
+## <a name="stats"></a><img src="./profile/bar.svg" height="22" alt=""> GitHub Stats
+
+<div align="center">
+  <img width="48%" alt="GitHub stats" src="./profile/stats.svg"/>
+  <img width="48%" alt="Most used languages" src="./profile/top-langs.svg"/>
+</div>
+<div align="center">
+  <img width="96%" alt="Contribution streak" src="./profile/streak.svg"/>
+</div>
 
 ## <img src="./profile/bar.svg" height="22" alt=""> More Projects
 
