@@ -43,4 +43,3 @@ My home lab is where I practise, experiment with security tools and work through
 
 - 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)**: six Kali tools, with commands and screenshot evidence.
 - 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)**: an isolated VirtualBox and Kali lab.
-- ⚽ **[Demo FC Hub](https://github.com/cyberlynz/Demo-FC)**: football tournament management app built with React, TypeScript, Tailwind and Supabase.
