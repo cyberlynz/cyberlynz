@@ -44,4 +44,3 @@ My home lab is where I practise, experiment with security tools and work through
 - 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)**: six Kali tools, with commands and screenshot evidence.
 - 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)**: an isolated VirtualBox and Kali lab.
 - 🧩 **[CVE-2024-21413 — MonikerLink](https://github.com/cyberlynz/CVE-2024-21413)**: a lab-focused vulnerability research and proof-of-concept repository.
-- 🕵️ **[TryHackMe Write-ups](https://github.com/cyberlynz/Collins/tree/main/TryHackMe-Writeups)**: OSINT and SIEM learning documentation.
