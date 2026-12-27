@@ -2,7 +2,7 @@
 
 <img src="./profile/banner.svg" alt="Lynx: cybersecurity, pentesting, SOC, homelab" width="100%"/>
 
-# 👋 Hey, I'm Collins aka **Lynx**
+# 👋 Hey, I'm Collins aka **Lynz**
 
 **Aspiring Junior Penetration Tester · Red Team · Web App Security · TryHackMe Top 3%**
 
