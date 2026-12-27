@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cyberlynz/cyberlynz/main/profile/banner.svg?v=327dc064" alt="cyberlynz: cybersecurity, pentesting, SOC, homelab" width="100%"/>
+<img src="https://raw.githubusercontent.com/cyberlynz/cyberlynz/327dc064818ad8b3c445a6ec136a5a4f030b2cc1/profile/banner.svg" alt="cyberlynz: cybersecurity, pentesting, SOC, homelab" width="100%"/>
 
 # 👋 Hey, I'm Collins aka **cyberlynz**
 
