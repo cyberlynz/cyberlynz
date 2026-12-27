@@ -6,11 +6,11 @@
 
 **Aspiring Junior Penetration Tester · Red Team · Web App Security · TryHackMe Top 3%**
 
-I break things in authorized labs, work out why, and write up how to fix them.
+I practise offensive security in authorised labs, investigate how weaknesses work, and document what I learn alongside practical remediation notes.
 
 [![GitHub](https://img.shields.io/badge/-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=2DD4BF)](https://github.com/cyberlynz)
 [![TryHackMe](https://img.shields.io/badge/-TryHackMe-0F172A?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF)](https://tryhackme.com/p/cyberlinx)
-[LinkedIn](https://www.linkedin.com/in/collinsokike/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://www.linkedin.com/in/collinsokike/)
 
 ![Kali Linux](https://img.shields.io/badge/-Kali_Linux-0F172A?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF) ![Linux](https://img.shields.io/badge/-Linux-0F172A?style=for-the-badge&logo=linux&logoColor=2DD4BF) ![Python](https://img.shields.io/badge/-Python-0F172A?style=for-the-badge&logo=python&logoColor=2DD4BF) ![Bash](https://img.shields.io/badge/-Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=2DD4BF) ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-0F172A?style=for-the-badge&logo=burpsuite&logoColor=2DD4BF) ![Metasploit](https://img.shields.io/badge/-Metasploit-0F172A?style=for-the-badge&logo=metasploit&logoColor=2DD4BF) ![Wireshark](https://img.shields.io/badge/-Wireshark-0F172A?style=for-the-badge&logo=wireshark&logoColor=2DD4BF) ![Docker](https://img.shields.io/badge/-Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2DD4BF) ![Git](https://img.shields.io/badge/-Git-0F172A?style=for-the-badge&logo=git&logoColor=2DD4BF)
 
@@ -20,13 +20,13 @@ I break things in authorized labs, work out why, and write up how to fix them.
 
 ## <a name="glance"></a><img src="./profile/bar.svg" height="22" alt=""> At a glance
 
-I'm focused on offensive security, especially penetration testing, web application security and red teaming. I've completed cybersecurity training and internships, and continue building my skills through hands-on labs and security challenges.
+I'm focused on offensive security, especially penetration testing, web application security, and red teaming. I've completed cybersecurity training and internships, and I continue to build practical skills through hands-on labs and security challenges.
 
-I enjoy learning by doing, documenting what I find and understanding how vulnerabilities can be fixed. I'm also developing my knowledge of security monitoring and incident investigation.
+I learn by testing, investigating, documenting evidence, and understanding how identified weaknesses can be addressed. I also maintain complementary skills in security monitoring and incident investigation.
 
 ## <a name="lab"></a><img src="./profile/bar.svg" height="22" alt=""> My Home Lab
 
-My home lab is where I practise, experiment with security tools and work through hands-on challenges. I mainly use Kali Linux and VirtualBox, with platforms like TryHackMe and vulnerable machines for practice.
+I use my home lab to practise, experiment with security tools, and work through hands-on challenges. My setup centres on Kali Linux and VirtualBox, supported by platforms such as TryHackMe and intentionally vulnerable machines.
 
 ## <a name="projects"></a><img src="./profile/bar.svg" height="22" alt=""> Featured Security Work
 
@@ -41,6 +41,7 @@ My home lab is where I practise, experiment with security tools and work through
 
 ## <img src="./profile/bar.svg" height="22" alt=""> More Projects
 
-- 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)**: six Kali tools, with commands and screenshot evidence.
-- 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)**: an isolated VirtualBox and Kali lab.
-- 🧩 **[CVE-2024-21413 — MonikerLink](https://github.com/cyberlynz/CVE-2024-21413)**: a lab-focused vulnerability research and proof-of-concept repository.
+- 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)** — I documented practical reconnaissance using six Kali tools, with commands and screenshot evidence.
+- 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)** — I documented an isolated VirtualBox and Kali Linux lab.
+- 🧩 **[CVE-2024-21413 — MonikerLink](https://github.com/cyberlynz/CVE-2024-21413)** — I use this repository to document lab-focused vulnerability research and proof-of-concept work.
+
