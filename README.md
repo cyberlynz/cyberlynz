@@ -35,13 +35,13 @@ I use my home lab to practise, experiment with security tools, and work through 
 <a href="https://github.com/cyberlynz/TECHBIZ/tree/HEAD/WK%206/Task%203"><img src="./profile/tiles/techbiz-basic-pentesting.svg" width="48%" alt="TechBiz Academy capstone: TryHackMe Basic Pentesting"/></a>
 <a href="https://github.com/cyberlynz/NETWORKWALKS/tree/HEAD/WEEK%204"><img src="./profile/tiles/mediroza-assessment.svg" width="48%" alt="NetworkWalks training project: Mediroza penetration test"/></a>
 <a href="https://github.com/cyberlynz/NETWORKWALKS"><img src="./profile/tiles/networkwalks-internship.svg" width="48%" alt="NetworkWalks internship portfolio"/></a>
-<a href="https://github.com/cyberlynz/Ai-RED-TEAMER"><img src="./profile/tiles/ai-red-teamer.svg" width="48%" alt="AI Red Teamer security labs"/></a>
 
 </div>
 
 ## <img src="./profile/bar.svg" height="22" alt=""> More Projects
 
 - 🔎 **[Footprinting & Reconnaissance](https://github.com/cyberlynz/B083-W2-PM1-FOOTPRINTING-RECONNAISSANCE)** — I documented practical reconnaissance using six Kali tools, with commands and screenshot evidence.
-- 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/NETWORKWALKS-B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)** — I documented an isolated VirtualBox and Kali Linux lab.
-- 🧩 **[CVE-2024-21413 — MonikerLink](https://github.com/cyberlynz/CVE-2024-21413)** — I use this repository to document lab-focused vulnerability research and proof-of-concept work.
+- 🧪 **[Cybersecurity Lab Setup](https://github.com/cyberlynz/B083-WK1-PM1-CYBERSECURITY-LAB-SETUP)** — I documented my isolated VirtualBox and Kali Linux lab setup.
+- 🧾 **[Log Analysis with SIEM](https://github.com/cyberlynz/Collins/tree/main/TryHackMe-Writeups/Log-Analysis-with-SIEM)** — my TryHackMe write-up on SIEM log analysis.
+- 🔍 **[Overheard at Breakfast — OSINT](https://github.com/cyberlynz/Collins/tree/main/TryHackMe-Writeups/overheard-at-breakfast)** — my documented OSINT investigation and evidence.
 
