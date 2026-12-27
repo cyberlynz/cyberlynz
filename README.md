@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile/banner.svg" alt="Lynx: cybersecurity, pentesting, SOC, homelab" width="100%"/>
+<img src="./profile/banner.svg" alt="cyberlynz: cybersecurity, pentesting, SOC, homelab" width="100%"/>
 
 # 👋 Hey, I'm Collins aka **Lynz**
 
